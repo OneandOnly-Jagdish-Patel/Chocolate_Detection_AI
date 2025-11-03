@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['chocolate']
+
+roboflow:
+  workspace: robocup2022p2
+  project: chocolate-j4elz
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/robocup2022p2/chocolate-j4elz/dataset/1
